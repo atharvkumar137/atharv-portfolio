@@ -1,74 +1,293 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Atharv's personal web developer portfolio.">
-<title>Atharv | Web Developer</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Atharv's personal portfolio showcasing web development and KIRA-AI.">
+    <meta name="theme-color" content="#080811">
+    <title>Atharv | Web Developer & Creator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="header">
-<a href="#home" class="logo">ATHARV<span>.</span></a>
-<button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
-<nav class="navbar" id="navbar">
-<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Contact</a>
-</nav>
-</header>
-<main>
-<section class="hero" id="home">
-<div class="hero-content">
-<p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
-<h1>Hi, I'm <span>Atharv.</span></h1>
-<h2>I create <span id="typing">Modern Websites</span></h2>
-<p class="hero-description">I build creative, modern and responsive websites using web technologies. Turning ideas into digital experiences.</p>
-<div class="hero-buttons"><a href="#projects" class="btn primary">Explore My Work ↗</a><a href="#contact" class="btn secondary">Contact Me</a></div>
-<p class="availability"><span class="status-dot"></span>Learning, building and improving every day.</p>
-</div>
-<div class="hero-visual"><div class="glow"></div><div class="code-card">
-<div class="card-top"><span></span><span></span><span></span><small>atharv.js</small></div>
-<div class="code-content">
-<p><span class="purple">const</span> developer = {</p><p>&nbsp; name: <span class="blue">"Atharv"</span>,</p><p>&nbsp; passion: <span class="blue">"Coding"</span>,</p><p>&nbsp; creative: <span class="green">true</span>,</p><p>&nbsp; learning: <span class="green">true</span></p><p>};</p><br>
-<p><span class="purple">function</span> <span class="blue">createFuture</span>() {</p><p>&nbsp; return <span class="blue">"Let's build!"</span>;</p><p>}</p>
-</div></div></div>
-</section>
-<section class="section about" id="about">
-<p class="eyebrow">GET TO KNOW ME</p><h2 class="section-title">About <span>Me</span></h2>
-<div class="about-card"><h3>I'm Atharv 👋</h3>
-<p>I'm a creative learner interested in web development, design and technology. I enjoy experimenting with code and creating beautiful digital experiences.</p>
-<p>My goal is to turn creative ideas into useful websites while continuously improving my skills.</p></div>
-</section>
-<section class="section" id="skills">
-<p class="eyebrow">WHAT I'M LEARNING</p><h2 class="section-title">My <span>Skills</span></h2>
-<div class="skills-grid">
-<div class="skill-card"><span class="skill-icon">🌐</span><h3>HTML</h3><p>Website structure</p></div>
-<div class="skill-card"><span class="skill-icon">🎨</span><h3>CSS</h3><p>Design and styling</p></div>
-<div class="skill-card"><span class="skill-icon">⚡</span><h3>JavaScript</h3><p>Interactive websites</p></div>
-<div class="skill-card"><span class="skill-icon">💻</span><h3>VS Code</h3><p>Development environment</p></div>
-</div></section>
-<section class="section" id="projects">
-<p class="eyebrow">SOME OF MY WORK</p><h2 class="section-title">Featured <span>Projects</span></h2>
-<div class="projects-grid">
-<article class="project-card">
-<a class="project-image-link" href="https://kira-ai-6fyj.onrender.com/" target="_blank" rel="noopener noreferrer" aria-label="Open KIRA-AI in a new tab">
-<div class="project-art kira-project-art"><img src="images/kira-logo.png" alt="KIRA-AI logo" class="kira-project-logo"></div>
-</a>
-<div class="project-info"><span class="project-label">PERSONAL AI PROJECT</span><h3>KIRA-AI</h3>
-<p>A personal AI assistant built to chat, help and make everyday tasks easier.</p>
-<div class="tags"><span>Python</span><span>Flask</span><span>JavaScript</span><span>AI</span></div></div>
-</article>
-<article class="project-card"><div class="project-art art-two">02</div><div class="project-info"><span class="project-label">CONCEPT PROJECT</span><h3>Creative Portfolio</h3><p>A stylish portfolio concept for a creative professional.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div></div></article>
-<article class="project-card"><div class="project-art art-three">03</div><div class="project-info"><span class="project-label">CONCEPT PROJECT</span><h3>Landing Page</h3><p>A clean landing page concept with a modern layout.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JS</span></div></div></article>
-</div>
-<p class="project-note">KIRA-AI is my personal AI project. The other two cards are concept placeholders.</p>
-</section>
-<section class="section contact" id="contact">
-<p class="eyebrow">LET'S CONNECT</p><h2 class="section-title">Have a project in <span>mind?</span></h2>
-<p>I'm always interested in learning and exploring new ideas.</p>
-<a href="mailto:YOUR_EMAIL_HERE" class="btn primary">Send Me an Email ↗</a>
-<p class="email-note">Replace YOUR_EMAIL_HERE with your email address.</p>
-</section>
-</main>
-<footer><a href="#home" class="logo">ATHARV<span>.</span></a><p>© <span id="year"></span> Atharv. Built with curiosity and code.</p></footer>
-<script src="script.js"></script>
-</body></html>
+
+    <!-- NAVIGATION -->
+    <header class="header">
+        <a href="#home" class="logo">ATHARV<span>.</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav class="navbar" id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact" class="nav-contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">WELCOME TO MY DIGITAL SPACE</p>
+
+                <h1>Hi, I'm <span>Atharv.</span></h1>
+
+                <h2>I create <span id="typing">Modern Websites</span></h2>
+
+                <p class="hero-description">
+                    I'm a creative learner passionate about coding,
+                    technology and building modern digital experiences.
+                    Turning ideas into reality, one project at a time.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary">
+                        Explore My Work ↗
+                    </a>
+                    <a href="#contact" class="btn secondary">
+                        Contact Me
+                    </a>
+                </div>
+
+                <p class="availability">
+                    <span class="status-dot"></span>
+                    Learning, building and improving every day.
+                </p>
+            </div>
+
+            <div class="hero-visual">
+                <div class="glow"></div>
+
+                <div class="code-card">
+                    <div class="card-top">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <small>atharv.js</small>
+                    </div>
+
+                    <div class="code-content">
+                        <p><span class="purple">const</span> developer = {</p>
+                        <p>&nbsp; name: <span class="blue">"Atharv"</span>,</p>
+                        <p>&nbsp; passion: <span class="blue">"Coding"</span>,</p>
+                        <p>&nbsp; creative: <span class="green">true</span>,</p>
+                        <p>&nbsp; learning: <span class="green">true</span></p>
+                        <p>};</p>
+                        <br>
+                        <p><span class="purple">function</span> <span class="blue">createFuture</span>() {</p>
+                        <p>&nbsp; return <span class="blue">"Let's build!"</span>;</p>
+                        <p>}</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <p class="eyebrow">GET TO KNOW ME</p>
+            <h2 class="section-title">About <span>Me</span></h2>
+
+            <div class="about-card">
+                <h3>I'm Atharv 👋</h3>
+
+                <p>
+                    I'm a creative learner interested in web development,
+                    design and technology. I enjoy experimenting with code
+                    and creating beautiful digital experiences.
+                </p>
+
+                <p>
+                    My goal is to turn creative ideas into useful websites
+                    while continuously improving my skills.
+                </p>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <p class="eyebrow">WHAT I'M LEARNING</p>
+            <h2 class="section-title">My <span>Skills</span></h2>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-icon">🌐</span>
+                    <h3>HTML</h3>
+                    <p>Website structure</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">🎨</span>
+                    <h3>CSS</h3>
+                    <p>Design and styling</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">⚡</span>
+                    <h3>JavaScript</h3>
+                    <p>Interactive websites</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">💻</span>
+                    <h3>VS Code</h3>
+                    <p>Development environment</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <p class="eyebrow">SOME OF MY WORK</p>
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+
+            <div class="projects-grid">
+
+                <!-- KIRA AI -->
+                <article class="project-card kira-card">
+                    <a
+                        href="https://kira-ai-6fyj.onrender.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="project-image-link"
+                        aria-label="Open KIRA-AI in a new tab"
+                    >
+                        <div class="project-art kira-art">
+                            <img
+                                src="images/kira-logo.png"
+                                alt="KIRA-AI logo"
+                                class="kira-logo"
+                            >
+                            <span class="open-project">OPEN PROJECT ↗</span>
+                        </div>
+                    </a>
+
+                    <div class="project-info">
+                        <span class="project-label">PERSONAL AI PROJECT</span>
+                        <h3>KIRA-AI</h3>
+
+                        <p>
+                            My personal AI assistant, designed to chat,
+                            answer questions and help with everyday tasks.
+                        </p>
+
+                        <div class="tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>JavaScript</span>
+                            <span>AI</span>
+                        </div>
+
+                        <a
+                            href="https://kira-ai-6fyj.onrender.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-link"
+                        >
+                            Visit KIRA-AI ↗
+                        </a>
+                    </div>
+                </article>
+
+                <!-- CONCEPT PROJECT -->
+                <article class="project-card">
+                    <div class="project-art art-two">
+                        <span>02</span>
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-label">CONCEPT PROJECT</span>
+                        <h3>Creative Portfolio</h3>
+
+                        <p>
+                            A stylish portfolio concept for a creative
+                            professional.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- CONCEPT PROJECT -->
+                <article class="project-card">
+                    <div class="project-art art-three">
+                        <span>03</span>
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-label">CONCEPT PROJECT</span>
+                        <h3>Landing Page</h3>
+
+                        <p>
+                            A clean landing page concept with a modern
+                            layout and responsive design.
+                        </p>
+
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+
+            <p class="project-note">
+                KIRA-AI is my personal project. The other two cards
+                are concept projects.
+            </p>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact" id="contact">
+            <p class="eyebrow">LET'S CONNECT</p>
+
+            <h2 class="section-title">
+                Have a project in <span>mind?</span>
+            </h2>
+
+            <p class="contact-description">
+                Have an idea or want to connect? Feel free to send me
+                an email. I'd love to hear from you!
+            </p>
+
+            <a
+                href="mailto:atharvkumar291@gmail.com?subject=Hello%20Atharv"
+                class="btn primary email-btn"
+            >
+                Send Me an Email ↗
+            </a>
+
+            <a
+                href="mailto:atharvkumar291@gmail.com"
+                class="email-address"
+            >
+                atharvkumar291@gmail.com
+            </a>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="logo">ATHARV<span>.</span></a>
+
+        <p>
+            © <span id="year"></span> Atharv.
+            Built with curiosity and code.
+        </p>
+
+        <a href="#home" class="back-top">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
